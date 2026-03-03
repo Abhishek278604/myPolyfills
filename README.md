@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔧 myPolyfills
+#  myPolyfills
 
 **A deep dive into JavaScript Prototypes & Polyfills — hand-crafted from scratch.**
 
@@ -21,7 +21,7 @@
 
 Whether you're preparing for interviews, strengthening your JavaScript fundamentals, or just curious about how `map`, `reduce`, or `flat` actually work — this repo has you covered.
 
-> _"The best way to understand a tool is to build it yourself."_
+> _"The best way to understand a javascript is to code yourself."_
 
 ---
 
@@ -31,7 +31,6 @@ Whether you're preparing for interviews, strengthening your JavaScript fundament
 |---|---|
 | **JavaScript (ES6+)** | Core language for all polyfill implementations |
 | **Prototypal Inheritance** | Extending native objects via `Array.prototype`, `String.prototype`, etc. |
-| **Vanilla JS** | Zero dependencies — pure JavaScript, nothing else |
 | **Node.js** | Runtime environment for executing and testing files locally |
 
 > ✅ No frameworks. No libraries. No build tools. Just pure JavaScript.
@@ -46,34 +45,20 @@ Custom polyfills and prototype extensions for **n-level nested arrays of numbers
 
 | Polyfill | Description |
 |---|---|
-| **Flatten** | Recursively flattens an array of any nesting depth |
-| **Mean** | Calculates arithmetic mean to **6 decimal places** |
-| **Median** | Calculates median value to **6 decimal places** |
-| **Mode** | Determines the most frequently occurring value(s) |
+| **nlevelFlatten** | Recursively flattens an array of any nesting depth |
+| **mean** | Flattens an array and calculates arithmetic mean to **6 decimal places** |
+| **median** | Flattens an array and calculates median value to **6 decimal places** |
+| **mode** | Flattens an array and determines the mode or most frequently occurring value(s) |
 
 ---
 
 ## 🚀 Getting Started
-
-No installation or setup required — just clone and run.
 
 ### Prerequisites
 
 - [Node.js](https://nodejs.org/) installed on your machine, **or**
 - Any modern browser's Developer Console
 
-### Usage
-
-```bash
-# Clone the repository
-git clone https://github.com/Abhishek278604/myPolyfills.git
-
-# Navigate into the project
-cd myPolyfills
-
-# Run a specific file
-node mypolyfill-Array1.js
-```
 
 Alternatively, paste any file's content directly into your **browser DevTools console** and experiment in real time.
 
@@ -81,27 +66,15 @@ Alternatively, paste any file's content directly into your **browser DevTools co
 
 ## 🧠 Concepts Covered
 
-```
-myPolyfills
-├── Prototypal Inheritance       → Extending built-in objects via .prototype
-├── Polyfills                    → Custom re-implementations of native methods
-├── Array Methods
-│   ├── forEach
-│   ├── map
-│   ├── reduce
-│   └── flat (n-level deep)
-└── Statistical Algorithms
-    ├── Mean   (6 decimal precision)
-    ├── Median (6 decimal precision)
-    └── Mode
-```
-
 ---
 
 ## 🗺️ Roadmap
 
-- [x] Flatten n-level nested arrays
-- [x] Statistical methods: Mean, Median, Mode
+- [x] `flat` polyfill : Flatten n-level nested array of numbers
+- [x] `flat` polyfill and calculate values from an array of numbers : Flatten n-level nested array of numbersStatistical methods: Mean, Median, Mode
+- [ ] `forEach` polyfill
+- [ ] `reduce` polyfill
+- [ ] `map` polyfill
 - [ ] `filter` polyfill
 - [ ] `find` & `findIndex` polyfills
 - [ ] `every` & `some` polyfills
@@ -121,15 +94,7 @@ myPolyfills
 ---
 
 ## 🤝 Contributing
-
-Contributions are always welcome! If you'd like to add your own polyfill or improve an existing one:
-
-1. Fork the repository
-2. Create a new branch (`git checkout -b feature/my-polyfill`)
-3. Commit your changes (`git commit -m 'Add my-polyfill'`)
-4. Push to the branch (`git push origin feature/my-polyfill`)
-5. Open a Pull Request
-
+PLEASE DO NOT !! Send Any Contribution Request
 ---
 
 ## 📬 Stay Updated
@@ -137,6 +102,7 @@ Contributions are always welcome! If you'd like to add your own polyfill or impr
 This repo is actively maintained and expanding.  
 **⭐ Star the repo** to get notified when new polyfills drop — keep visiting for updates!
 
+** Thank You !! **
 ---
 
 ## 👤 Author
@@ -151,6 +117,6 @@ Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information
 
 ---
 
-<div align="center">
-  <sub>Built with ❤️ and vanilla JavaScript</sub>
-</div>
+---
+Special Credits and Thanks To @hiteshchoudhary, @piyushgarg-dev and the entire @chaicodehq team for knowledge.
+---
