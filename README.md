@@ -102,7 +102,6 @@ PLEASE DO NOT !! Send Any Contribution Request
 This repo is actively maintained and expanding.  
 **⭐ Star the repo** to get notified when new polyfills drop — keep visiting for updates!
 
-** Thank You !! **
 ---
 
 ## 👤 Author
@@ -118,5 +117,11 @@ Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information
 ---
 
 ---
-Special Credits and Thanks To @hiteshchoudhary, @piyushgarg-dev and the entire @chaicodehq team for knowledge.
+Special Credits and Thanks To :
+- **Hitesh Chaudhary Sir** - [@hiteshchoudhary](https://github.com/hiteshchoudhary)
+- **Piyush Sir** - [@piyushgarg-dev](https://github.com/piyushgarg-dev), 
+- **Chaicode Team** - [@chaicodehq](https://github.com/chaicodehq)
+
+  
+** Thank You !! **
 ---
